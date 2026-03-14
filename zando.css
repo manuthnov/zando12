@@ -1,0 +1,116 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    padding-inline: 100px   ;
+    display: flex;
+    justify-content: space-between;
+}
+.menu .ul{
+    display: flex;
+    list-style: none;
+}
+.menu .ul .li .a{
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+    display: block;
+    font-size: 22px;
+    font-weight: 550;
+    text-transform: uppercase;
+    transition: 200ms all ease-in-out;
+    position: relative;
+}
+.menu .ul .li .a:hover{
+    background-color: rgba(128, 128, 128, 0.201);
+}
+.menu .ul .li .drop1{
+    background-color: white;
+    position: absolute;
+    left: 0;
+    display: flex;
+    width: 100%;
+    height: 0;
+    box-shadow: 0 5px 5px rgba(0, 0, 0, 0.084);
+    overflow: hidden;
+    padding-inline: 80px;
+    transition: 300ms all ease-in-out;
+}
+.menu .ul .li:hover .drop1{
+    height: 570px;
+}
+.menu .ul .li .drop1 ul{
+    list-style: none;
+    width: calc(100%/6);
+}
+.menu .ul .li .drop1 ul li a{
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    line-height: 31px;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    object-fit: contain;
+}
+.logo img{
+    width: 130px;
+}
+.auth{
+    display: flex;
+    align-items: center;
+
+}
+.auth ul{
+    display: flex;
+    list-style: none;
+}
+.auth ul li a{
+    color: black;
+    text-decoration: none;
+    padding: 10px;
+    transition: 200ms all ease-in-out;
+    display: block;
+    font-size: 22px;
+    text-transform: uppercase;
+    font-weight: 550;
+    border-radius: 7px;
+}
+.auth ul li a:hover{
+    background-color: rgba(128, 128, 128, 0.201);
+}
+.auth ul li form{
+    position: relative;
+}
+.auth ul li form input{
+    width: 170px;
+    padding: 10px 0 10px 45px;
+    border: 1px solid gray;
+    font-style: 18px;
+    border-radius: 7px;
+}
+.auth ul li form i{
+    position: absolute;
+    top: 50%;
+    left: 15px;
+    transform: translateY(-50%);
+    color: gray;
+    font-size: 18px;
+}
+.discount{
+    width: 100%;
+    padding-inline: 80px;
+    font-weight: 700;
+    color: rgb(255, 255, 255);
+    font-size: 12px;
+    white-space: pre-wrap;
+    background-color: black;
+    height: 80px;
+    text-align: center;
+    
+}
